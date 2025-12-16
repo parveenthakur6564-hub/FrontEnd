@@ -29,6 +29,7 @@ const Header = () => {
                        duration-300 font-semibold"
           >
             Signup
+            <h1>Ankit</h1>
           </Link>
         </nav>
 
